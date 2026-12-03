@@ -522,7 +522,7 @@ wheels = [
 
 [[package]]
 name = "jobhound"
-version = "0.18.14"
+version = "0.18.15"
 source = { editable = "." }
 dependencies = [
     { name = "browser-cookie3" },

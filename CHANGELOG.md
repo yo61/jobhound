@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.18.16](https://github.com/yo61/jobhound/compare/v0.18.15...v0.18.16) (2026-12-10)
+
+
+### Dependencies
+
+* bump the uv-production group with 2 updates ([#259](https://github.com/yo61/jobhound/issues/259)) ([c576a87](https://github.com/yo61/jobhound/commit/c576a87196dd08eea8afc8f39b1a422b5ec10fa9))
+
 ## [0.18.15](https://github.com/yo61/jobhound/compare/v0.18.14...v0.18.15) (2026-12-03)
 
 

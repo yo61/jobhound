@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.18.17](https://github.com/yo61/jobhound/compare/v0.18.16...v0.18.17) (2026-12-17)
+
+
+### Dependencies
+
+* bump cyclopts from 5.7.0 to 5.7.3 in the uv-production group ([#266](https://github.com/yo61/jobhound/issues/266)) ([08ada15](https://github.com/yo61/jobhound/commit/08ada1535486585cb4e01512cc3618abd929f327))
+
 ## [0.18.16](https://github.com/yo61/jobhound/compare/v0.18.15...v0.18.16) (2026-12-15)
 
 

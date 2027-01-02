@@ -79,7 +79,8 @@ tasks:
   dev:hooks-install:
     desc: Install git hooks (pre-commit, commit-msg, pre-push)
     summary: >-
-      Installs the pre-commit, commit-msg and pre-push hooks. Run once per clone; nothing else
+      Installs the pre-commit, commit-msg and pre-push hooks. The arbitre
+      hook also needs `mise install`. Run once per clone; nothing else
       here does it for you.
     cmds:
       - prek install --hook-type pre-commit --hook-type commit-msg --hook-type pre-push
